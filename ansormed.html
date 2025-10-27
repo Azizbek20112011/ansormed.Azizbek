@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Erkinov Azizbek</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <style>
+    /* === Asosiy dizayn === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0e0e0e;
+      color: #fff;
+    }
+
+    /* === Header === */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(10px);
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 1.5em;
+      font-weight: 700;
+    }
+
+    .logo span {
+      color: #00d4ff;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00d4ff;
+    }
+
+    /* === Hero qismi === */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(135deg, #1a1a1a, #0c0c0c);
+      padding: 0 20px;
+    }
+
+    .hero h2 {
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    .hero h2 span {
+      color: #00d4ff;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 30px;
+      border-radius: 30px;
+      background: #00d4ff;
+      color: #000;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fff;
+    }
+
+    /* === Bo‘limlar === */
+    .section {
+      padding: 100px 80px;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .section {
+        padding: 80px 20px;
+      }
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+
+    .section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .section h2::after {
+      content: "";
+      width: 60px;
+      height: 3px;
+      background: #00d4ff;
+      display: block;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    /* === Loyihalar === */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .project {
+      background: #1c1c1c;
+      padding: 30px;
+      border-radius: 10px;
+      transition: 0.4s;
+    }
+
+    .project:hover {
+      transform: translateY(-10px);
+      background: #00d4ff;
+      color: #000;
+    }
+
+    /* === Ko‘nikmalar === */
+    .skills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .skills li {
+      background: #1c1c1c;
+      padding: 12px 25px;
+      border-radius: 30px;
+      list-style: none;
+      transition: 0.3s;
+    }
+
+    .skills li:hover {
+      background: #00d4ff;
+      color: #000;
+      transform: scale(1.1);
+    }
+
+    /* === Aloqa === */
+    a {
+      color: #00d4ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      background: #111;
+      font-size: 0.9em;
+      color: #888;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- === Header === -->
+  <header>
+    <h1 class="logo">Erkinov <span>Azizbek</span></h1>
+    <nav>
+      <ul>
+        <li><a href="#about">Men haqimda</a></li>
+        <li><a href="#projects">Loyihalar</a></li>
+        <li><a href="#skills">Ko‘nikmalar</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- === Hero bo‘lim === -->
+  <section class="hero">
+    <h2>Salom, men <span class="typed"></span></h2>
+    <p>Frontend dasturchi va dizayn sohasida ijod qiluvchi professionalman.</p>
+    <a href="#projects" class="btn">Loyihalarni ko‘rish</a>
+  </section>
+
+  <!-- === Men haqimda === -->
+  <section id="about" class="section">
+    <h2>Men haqimda</h2>
+    <p>Men <b>Erkinov Azizbek</b> — frontend dasturchi. Zamonaviy, foydalanuvchi uchun qulay va dizayni mukammal saytlar yaratishga qiziqaman.  
+    Kodlash, dizayn va animatsiyalar orqali g‘oyalarni hayotga tatbiq etaman.</p>
+  </section>
+
+  <!-- === Loyihalar === -->
+  <section id="projects" class="section">
+    <h2>Loyihalar</h2>
+    <div class="project-grid">
+      <div class="project">
+        <h3>💊 AnsorMed</h3>
+        <p>Tibbiyotga oid xizmatlarni taqdim etuvchi, zamonaviy veb-ilova.</p>
+        <p><a href="#">Loyihani ko‘rish →</a></p>
+      </div>
+      <div class="project">
+        <h3>🌐 Portfolio</h3>
+        <p>Shaxsiy portfolio — animatsiya va responsive dizayn asosida.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- === Ko‘nikmalar === -->
+  <section id="skills" class="section">
+    <h2>Ko‘nikmalar</h2>
+    <ul class="skills">
+      <li>HTML / CSS / JS</li>
+      <li>React.js</li>
+      <li>Figma</li>
+      <li>Responsive Design</li>
+      <li>UI/UX</li>
+    </ul>
+  </section>
+
+  <!-- === Aloqa === -->
+  <section id="contact" class="section">
+    <h2>Aloqa</h2>
+    <p>Email: <a href="mailto:azizbekerkinov@example.com">azizbekerkinov@example.com</a></p>
+    <p>Telegram: <a href="https://t.me/azizbek">t.me/azizbek</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Erkinov Azizbek. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <!-- === JS === -->
+  <script>
+    // Typing effect
+    const typedText = ["Frontend dasturchiman", "Dizaynerman", "Ijodkorman"];
+    let index = 0;
+    let charIndex = 0;
+    let currentText = "";
+    let isDeleting = false;
+    const span = document.querySelector(".typed");
+
+    function type() {
+      currentText = typedText[index];
+      span.textContent = isDeleting
+        ? currentText.substring(0, charIndex--)
+        : currentText.substring(0, charIndex++);
+
+      if (!isDeleting && charIndex === currentText.length) {
+        isDeleting = true;
+        setTimeout(type, 1200);
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        index = (index + 1) % typedText.length;
+        setTimeout(type, 400);
+      } else {
+        setTimeout(type, isDeleting ? 50 : 100);
+      }
+    }
+    type();
+
+    // Scroll animatsiya
+    ScrollReveal().reveal('.section', {
+      delay: 200,
+      distance: '50px',
+      origin: 'bottom',
+      duration: 800,
+      easing: 'ease-in-out'
+    });
+  </script>
+
+</body>
+</html>
